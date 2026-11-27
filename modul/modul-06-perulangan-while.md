@@ -357,6 +357,151 @@ Nilai 0-100: 80
 Nilai disimpan: 80
 ```
 
+**4. Program kasir toko alat tulis**
+
+Program digunakan untuk membeli alat tulis. Pembeli dapat memilih barang berdasarkan kode, menentukan jumlah pembelian, dan mendapatkan diskon jika memenuhi syarat.
+
+```python
+
+# PROGRAM KASIR SEDERHANA
+
+print("================================")
+print("       TOKO ALAT TULIS")
+print("================================")
+
+total_belanja = 0
+
+# FOR: Menampilkan daftar barang
+print("\nDAFTAR BARANG")
+
+for i in range(1, 5):
+    print("Daftar barang ke-", i)
+
+print("\n1. Buku      = Rp5000")
+print("2. Pensil    = Rp2000")
+print("3. Penghapus = Rp1500")
+print("4. Penggaris = Rp3000")
+
+# WHILE: Mengulang proses pembelian
+while True:
+
+    print("\nMasukkan kode barang (0 untuk selesai)")
+    kode = input("Pilih barang: ")
+
+    if kode == "0":
+        break
+
+    # MATCH CASE: Memilih barang
+    match kode:
+        case "1":
+            nama = "Buku"
+            harga = 5000
+
+        case "2":
+            nama = "Pensil"
+            harga = 2000
+
+        case "3":
+            nama = "Penghapus"
+            harga = 1500
+
+        case "4":
+            nama = "Penggaris"
+            harga = 3000
+
+        case _:
+            print("Kode barang tidak tersedia!")
+            continue
+
+    jumlah = int(input("Masukkan jumlah: "))
+
+    if jumlah <= 0:
+        print("Jumlah harus lebih dari 0!")
+        continue
+
+    subtotal = harga * jumlah
+    total_belanja = total_belanja + subtotal
+
+    print("Barang       :", nama)
+    print("Harga        : Rp", harga)
+    print("Jumlah       :", jumlah)
+    print("Subtotal     : Rp", subtotal)
+
+# IF ELSE: Menentukan diskon
+print("\n================================")
+print("           STRUK BELANJA")
+print("================================")
+
+print("Total Belanja: Rp", total_belanja)
+
+if total_belanja >= 100000:
+    diskon = total_belanja * 10 / 100
+    print("Anda mendapat diskon 10%")
+else:
+    diskon = 0
+    print("Anda tidak mendapat diskon")
+
+total_bayar = total_belanja - diskon
+
+print("Diskon       : Rp", diskon)
+print("Total Bayar  : Rp", total_bayar)
+
+print("================================")
+print("Terima kasih telah berbelanja!")
+
+```
+
+contoh interaksi:
+
+```text
+================================
+       TOKO ALAT TULIS
+================================
+
+DAFTAR BARANG
+1. Buku      = Rp5000
+2. Pensil    = Rp2000
+3. Penghapus = Rp1500
+4. Penggaris = Rp3000
+
+Pilih barang: 1
+Masukkan jumlah: 10
+
+Barang       : Buku
+Harga        : Rp 5000
+Jumlah       : 10
+Subtotal     : Rp 50000
+
+Pilih barang: 2
+Masukkan jumlah: 10
+
+Barang       : Pensil
+Harga        : Rp 2000
+Jumlah       : 10
+Subtotal     : Rp 20000
+
+Pilih barang: 0
+
+================================
+           STRUK BELANJA
+================================
+Total Belanja: Rp 70000
+Anda tidak mendapat diskon
+Diskon       : Rp 0
+Total Bayar  : Rp 70000
+================================
+Terima kasih telah berbelanja!
+```
+
+Penjelasan setiap struktur
+
+| Struktur   | Contoh dalam program       | Kegunaan                           |
+| ---------- | -------------------------- | ---------------------------------- |
+| for        | for i in range(1, 5)       | Mengulang tampilan sebanyak 4 kali |
+| while      | while True                 | Mengulang transaksi pembelian      |
+| if else    | if total_belanja >= 100000 | Menentukan diskon                  |
+| match case | match kode                 | Memilih barang berdasarkan kode    |
+
 ---
 
 ## Tugas Praktikum
