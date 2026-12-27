@@ -8,15 +8,6 @@ Membuat aplikasi pemesanan tiket bioskop untuk menerapkan materi Modul 1–6: in
 
 Program menampilkan daftar film, menerima jumlah tiket, menghitung harga berdasarkan usia penonton, memberi diskon member, memproses pembayaran, dan mencetak ringkasan transaksi. Program dapat melayani beberapa transaksi sampai pengguna keluar.
 
-## Batasan Materi
-
-Proyek ini **hanya menggunakan materi Modul 1–6**. Artinya:
-
-- Tidak menggunakan `list`, `tuple`, `dict`, atau `set`.
-- Tidak menggunakan fungsi buatan sendiri (`def`).
-- Tidak menggunakan library eksternal.
-- Semua data transaksi dihitung secara langsung tanpa penyimpanan kumpulan data.
-
 ## Fitur Wajib
 
 ### 1. Menu Utama Berulang
@@ -35,11 +26,11 @@ Menu terus tampil sampai pengguna memilih `0`.
 
 Gunakan `match-case` untuk memilih film:
 
-| Kode | Judul | Harga per tiket |
-|---|---|---|
-| A | Petualangan Angka | Rp35,000 |
-| B | Logika Malam | Rp45,000 |
-| C | Kode Rahasia | Rp55,000 |
+| Kode | Judul             | Harga per tiket |
+| ---- | ----------------- | --------------- |
+| A    | Petualangan Angka | Rp35,000        |
+| B    | Logika Malam      | Rp45,000        |
+| C    | Kode Rahasia      | Rp55,000        |
 
 Kode film tidak membedakan huruf besar dan kecil. Kode lain harus ditolak.
 
@@ -52,10 +43,10 @@ Kode film tidak membedakan huruf besar dan kecil. Kode lain harus ditolak.
 ### 4. Harga Berdasarkan Usia
 
 | Usia penonton | Kategori | Persentase harga |
-|---|---|---|
-| < 13 tahun | Anak | 70% |
-| 13–59 tahun | Dewasa | 100% |
-| ≥ 60 tahun | Senior | 80% |
+| ------------- | -------- | ---------------- |
+| < 13 tahun    | Anak     | 70%              |
+| 13–59 tahun   | Dewasa   | 100%             |
+| ≥ 60 tahun    | Senior   | 80%              |
 
 Usia harus 0–120. Jika tidak valid, minta ulang usia tersebut.
 
@@ -142,8 +133,6 @@ Terima kasih.
 - Gunakan `for` untuk memproses setiap tiket.
 - Gunakan `match-case` untuk menu utama dan pilihan film.
 - Gunakan `if-else` untuk kategori usia, diskon, dan pembayaran.
-- Program harus berjalan di Python 3.10+.
-- Sertakan `README.md` berisi cara menjalankan dan daftar fitur.
 
 ## Langkah Pengerjaan
 
@@ -154,19 +143,3 @@ Terima kasih.
 5. Tambahkan diskon member, pembayaran, kembalian, dan ringkasan.
 6. Akumulasikan total pendapatan dan tampilkan melalui menu.
 7. Uji kode film salah, jumlah tiket di luar batas, usia tidak valid, dan pembayaran kurang.
-8. Tulis README dan siapkan demo.
-
-## Kriteria Selesai
-
-- [ ] Menu berulang berjalan sampai pilihan `0`.
-- [ ] Pemilihan film menggunakan `match-case` dan kode salah ditolak.
-- [ ] Jumlah tiket divalidasi 1–10.
-- [ ] Usia setiap penonton divalidasi dan kategorinya benar.
-- [ ] Total, diskon member, pembayaran, dan kembalian benar.
-- [ ] Ringkasan transaksi dan total pendapatan ditampilkan.
-- [ ] Tidak menggunakan fungsi, list, atau dict.
-- [ ] Program dapat dijalankan sesuai README.
-
-## Penilaian
-
-Gunakan [rubrik penilaian Tahap 1](../README.md#rubrik-penilaian-tahap-1-modul-16).

@@ -8,17 +8,6 @@ Membuat kalkulator berbasis menu untuk menerapkan materi Modul 1–6: variabel, 
 
 Program menampilkan menu berulang. Pengguna memilih jenis perhitungan, memasukkan data, lalu melihat hasil. Program kembali ke menu sampai pengguna memilih keluar.
 
-## Batasan Materi
-
-Proyek ini **hanya menggunakan materi Modul 1–6**. Artinya:
-
-- Tidak menggunakan `list`, `tuple`, `dict`, atau `set`.
-- Tidak menggunakan fungsi buatan sendiri (`def`).
-- Tidak menggunakan library eksternal.
-- Semua logika ditulis langsung di alur program.
-
-Batasan ini bertujuan memastikan mahasiswa menguasai percabangan dan perulangan sebelum mempelajari struktur data dan fungsi.
-
 ## Fitur Wajib
 
 ### 1. Menu Berulang
@@ -194,8 +183,6 @@ Terima kasih.
 - Gunakan `while` untuk menu dan `for` pada fitur yang membutuhkan perulangan berhitungan.
 - Gunakan `match-case` untuk menu utama dan submenu.
 - Gunakan `if-else` untuk validasi dan perhitungan bersyarat.
-- Program harus berjalan di Python 3.10+.
-- Sertakan `README.md` berisi cara menjalankan dan daftar fitur.
 
 ## Langkah Pengerjaan
 
@@ -204,18 +191,3 @@ Terima kasih.
 3. Tambahkan submenu luas bangun dan konversi suhu.
 4. Tambahkan tabel perkalian, faktorial, dan deret menggunakan `for`.
 5. Uji pilihan salah, nilai nol, nilai negatif, dan pembagian dengan nol.
-6. Tulis README dan siapkan demo.
-
-## Kriteria Selesai
-
-- [ ] Menu berulang berjalan sampai pilihan `0`.
-- [ ] Operasi aritmatika dan pembagian nol ditangani.
-- [ ] Luas bangun dan konversi suhu menghasilkan nilai benar.
-- [ ] Tabel perkalian, faktorial, dan deret menggunakan `for`.
-- [ ] Pilihan menu salah tidak menghentikan program.
-- [ ] Tidak menggunakan fungsi, list, atau dict.
-- [ ] Program dapat dijalankan sesuai README.
-
-## Penilaian
-
-Gunakan [rubrik penilaian Tahap 1](../README.md#rubrik-penilaian-tahap-1-modul-16).
