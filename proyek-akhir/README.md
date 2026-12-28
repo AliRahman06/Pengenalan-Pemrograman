@@ -9,8 +9,8 @@
 
 Pilih salah satu:
 
-1. [Proyek 1 — Kalkulator Menu Interaktif](tahap-1/proyek-1-kalkulator-menu.md)
-2. [Proyek 2 — Pemesanan Tiket Bioskop](tahap-1/proyek-2-tiket-bioskop.md)
+1. [Proyek 1 — Kalkulator Menu Interaktif](UAS/proyek-1-kalkulator-menu.md)
+2. [Proyek 2 — Pemesanan Tiket Bioskop](UAS/proyek-2-tiket-bioskop.md)
 
 ### Ketentuan Proyek Akhir
 
